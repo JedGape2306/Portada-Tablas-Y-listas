@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Plantilla Empresa</title>
+    <style>
+        body {
+            background-color: #e6f0fa;
+            font-size: 18px;
+            font-family: Arial, sans-serif;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        td {
+            border: 1px solid black;
+            padding: 10px;
+            vertical-align: top;
+        }
+        th {
+            background-color: #cce0ff;
+        }
+        .logo {
+            width: 30%;
+            text-align: center;
+        }
+        .empresa {
+            width: 70%;
+        }
+        .empresa h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+        .links {
+            width: 30%;
+        }
+        .contenido {
+            width: 70%;
+        }
+        .footer {
+            text-align: center;
+        }
+        .imagenes-personaje img {
+            margin: 5px;
+            width: 200px;
+            height: 200px;
+            object-fit: contain;
+        }
+        /* Estilo para quitar subrayado y dejar links en negro */
+        .links a {
+            color: #000;
+            text-decoration: none;
+        }
+        .links a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <tr>
+            <td class="logo">
+                <img src="Microsoft_Logo_512px.png" alt="Logo de la empresa" width="120"><br>
+                <!-- Asegúrate de que logotec.png esté en la misma carpeta que este archivo -->
+            </td>
+            <td class="empresa">
+                <h1>Microsoft</h1>
+            </td>
+        </tr>
+        <tr>
+            <td class="links">
+                <a href="https://www.microsoft.com/es-mx/" target="_blank">Sitio oficial de Microsoft</a><br>
+                <a href="https://news.microsoft.com/exec/satya-nadella/" target="_blank">Satya Nadella - Microsoft News</a><br>
+                <a href="https://news.microsoft.com/es-es/2015/04/06/historia-microsoft-40-aniversario/" target="_blank">Historia de Microsoft - 40 Aniversario</a><br>
+            </td>
+            <td class="contenido">
+                Satya Nadella es el CEO de Microsoft desde 2014 y ha sido una de las figuras clave en la transformación moderna de la compañía. Microsoft es una empresa multinacional estadounidense fundada en 1975 por Bill Gates y Paul Allen, reconocida a nivel mundial por desarrollar software, hardware, servicios en la nube y soluciones tecnológicas. Entre sus productos más destacados se encuentran el sistema operativo Windows, la suite de productividad Microsoft Office y la plataforma de servicios en la nube Azure.<br><br>
+                <!-- Imágenes del personaje con hipervínculos -->
+                <div class="imagenes-personaje">
+                    <a href="https://news-microsoft-com.translate.goog/redmond-campus/?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=tc" target="_blank">
+                        <img src="Sede.jpg" alt="Img1">
+                    </a>
+                    <a href="https://news-microsoft-com.translate.goog/source/exec/satya-nadella/?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=tc" target="_blank">
+                        <img src="Satya.jpg" alt="Img2">
+                    </a>
+                    <a href="https://azure.microsoft.com/es-mx" target="_blank">
+                        <img src="Azure.png" alt="Img3">
+                    </a>
+                </div>
+                <!-- Cambia los nombres de los archivos por los que tengas en tu carpeta -->
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" class="footer">
+                Jesús Eduardo García Pérez - 5to Semestre - Ingeniería en Sistemas Computacionales - Grupo U - 23690507
+            </td>
+        </tr>
+    </table>
